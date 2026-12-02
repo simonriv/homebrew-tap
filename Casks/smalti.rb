@@ -1,6 +1,6 @@
 cask "smalti" do
-  version "0.9.1"
-  sha256 "1b3ae2831cd6d58ccf2ff0dc8c693273d700deb4f47b81344943b564509a86a7"
+  version "0.10.0"
+  sha256 "ed78787a7d90c46afcffe59a1bc1b2119cfd4a48c51928e7887f19d1fa9c8a9e"
 
   url "https://github.com/simonriv/smalti/releases/download/v#{version}/Smalti.dmg"
   name "Smalti"
